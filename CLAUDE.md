@@ -51,13 +51,14 @@ Following advice from Sohan's advisor: do not put unpublished research ideas, me
 ## Verified facts (source of truth)
 
 - Name: MD Shafikul Islam. Goes by Sohan.
-- Ph.D. program: Industrial Engineering, Department of Mechanical and Industrial Engineering, Louisiana State University. Started January 2025. Cumulative GPA 4.05.
+- Ph.D. program: Industrial Engineering, Department of Mechanical and Industrial Engineering, Louisiana State University. Started January 2025. Cumulative graduate GPA 4.05 (official transcript, Aug 2026; Sohan removed it from the site on Oct 15, 2026, so ask before showing it).
 - M.S. in Industrial Engineering (Thesis Option), Louisiana State University. Conferred August 14, 2026.
 - M.S. thesis: "Trustworthy Artificial Intelligence for Real-Time Quality Assurance in Additive Manufacturing." https://repository.lsu.edu/gradschool_theses/6431/
-- B.S. in Industrial and Production Engineering, Shahjalal University of Science and Technology, Bangladesh, 2024. GPA 3.74/4.00, top 5 percent.
-- Advisor: Dr. Mahathir Mohammad Bappy. Lab: AnalyticsIQ Lab.
-- Founder and Director, Computational Intelligence and Operations Lab (CIOL), since January 2022.
-- Publication counts (as of the July 2026 CV): 13 journal papers, 11 conference and workshop papers, 8 preprints. Update these numbers whenever publications change.
+- B.S. in Industrial and Production Engineering, Shahjalal University of Science and Technology, Bangladesh, 2024. CGPA 3.74/4.00. The November 2026 CV no longer claims "top 5 percent"; do not use it.
+- Advisor: Dr. Mahathir Mohammad Bappy. Lab: ASTRA Research Lab, LSU (formerly listed as AnalyticsIQ Lab).
+- Co-Founder and Co-Director, Computational Intelligence and Operations Lab (CIOL), since January 2022.
+- Grant writing: supporting role to the PI unless noted (LAMDA seed grant: assisted with the proposal, graduate researcher on the funded work; I-Corps: Entrepreneurial Lead).
+- Publication counts (as of the November 2026 CV): 14 journal papers (J14 accepted, in production), 11 conference and workshop papers, 7 preprints, 2 posters. Update these numbers whenever publications change.
 
 ## How to handle common update requests
 

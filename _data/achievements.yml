@@ -13,27 +13,29 @@ awards:
     text: For the paper "Multimodal Vision-Language Models for Automated and Explainable Postoperative Complication Risk Stratification".
   - icon: medal
     emoji: "🥉"
-    title: 3rd Place, DAIS Student Data Analytics Competition
+    title: 3rd Place, DAIS Data Analytics Competition
     meta: IISE Annual Conference and Expo, 2026
     text: National recognition by the IISE Data Analytics and Information Systems (DAIS) Division.
   - icon: trophy
     emoji: "🏆"
-    title: Champion, IISE Innovative Design Competition
+    title: 1st Place, IISE Innovative Design Competition
     meta: IISE Annual Conference and Expo, 2025
-    text: '"Hearth AI: Meaningful Connection at your Fingertips".'
+    text: 'First-place team for the design project "Hearth AI: Meaningful Connection at your Fingertips".'
   - icon: medal
     emoji: "🥈"
-    title: Runner-up, Stakeholder Engagement Data Challenge
+    title: First Runner-up, Stakeholder Engagement Data Challenge
     meta: INFORMS Annual Meeting, 2025
+    text: Analyzed large-scale stakeholder data to derive strategic insights for professional societies.
   - icon: medal
     emoji: "🥉"
-    title: 2nd Runner-up, QCRE Data Challenge
+    title: 3rd Place, QCRE Data Challenge Competition
     meta: IISE Annual Conference and Expo, 2025
+    text: Quality Control and Reliability Engineering Division competition, judged on holdout-data performance and the final presentation.
   - icon: mic
     emoji: "🎤"
     title: Best Graduate Oral Presentation
     meta: Louisiana Academy of Sciences, 99th Annual Meeting, 2025
-    text: Materials Science and Engineering division.
+    text: Best graduate oral presentation in the Materials Science and Engineering session.
   - icon: plane
     emoji: "✈️"
     title: NSF Student Travel Award
@@ -50,33 +52,36 @@ awards:
     emoji: "🎓"
     title: University Merit Scholarship
     meta: SUST, 2020 to 2024
-    text: Top 5% for four consecutive years.
+    text: For outstanding academic performance in four consecutive years.
 
+grants_note: Proposal preparation in a supporting role to the Principal Investigator, unless another role is noted.
 grants:
   - title: Physics-Informed ML for Process Defect Detection and Fatigue Modeling in WAAM
-    meta: NSF LAMDA Seed Grant, Aug 2025
+    meta: NSF EPSCoR Louisiana Materials Design Alliance (LAMDA) Seed Grant, Jul 2025 to Jun 2026
+    text: Assisted the PI in preparing the proposal, then served as the graduate researcher executing the funded work.
     status: Funded
     emoji: "✅"
     status_class: status-ok
-  - title: Cross-Modality Domain Adaptation for Anomaly Detection in LPBF Systems
-    meta: NASA EPSCoR CAN, Aug 2025
-    status: Recommended
-    emoji: "⭐"
-    status_class: status-accent
-  - title: Privacy-preserving Certification Framework for AMaaS Platforms
-    meta: NSF Southwest I-Corps IdeaLaunch, Feb to Mar 2025
-    status: Selected, Entrepreneurial Lead
+  - title: Privacy-Preserving Certification Framework for AMaaS Platforms
+    meta: NSF I-Corps Hub Southwest, IdeaLaunch Program, Feb to Mar 2025
+    text: Entrepreneurial Lead. Led customer discovery for the team, including most of its 24 customer interviews.
+    status: Selected
     emoji: "🚀"
     status_class: status-accent
   - title: Crowd-Sourced Data with ML for Road Condition Monitoring
-    meta: LTRC TIRE Program, Jan 2025
+    meta: Louisiana Transportation Research Center (LTRC) TIRE Program, Jan 2025
+    text: Assisted the PI in preparing the proposal.
     status: Not funded
     emoji: "📝"
 
 service:
+  - icon: users
+    emoji: "🪑"
+    title: Session Chair, Metal Additive Manufacturing Process II, 2026 IISE Annual Conference and Expo
+    meta: May 2026
   - icon: flag
     emoji: "⚖️"
-    title: Judge, Louisiana Science and Engineering Fair (LSEF), Senior Division
+    title: Volunteer Judge, Louisiana Science and Engineering Fair (LSEF), Senior Division
     meta: Apr 2026
   - icon: mic
     emoji: "🎙️"
@@ -85,11 +90,15 @@ service:
     text: '"Application of Machine Learning Methods in Grease Manufacturing under Data Scarcity." <a href="https://drive.google.com/file/d/1C9_OywNGRFTo3NkrM9h7bl9viEQqztRU/view?usp=drive_link" target="_blank" rel="noopener">Slides</a>'
   - icon: review
     emoji: "📝"
-    title: Reviewer, Expert Systems with Applications (Elsevier), Heliyon (Elsevier), Digital Twins and Applications (Wiley), and the 2026 MSEC Conference
+    title: Reviewer, The International Journal of Advanced Manufacturing Technology (Springer Nature), Expert Systems with Applications (Elsevier), Heliyon (Elsevier), Digital Twins and Applications (Wiley), Frontiers in Medicine, and ASME MSEC 2026
     meta: 2025 to present
+  - icon: review
+    emoji: "🏅"
+    title: Reviewer Recognition Certificates, Expert Systems with Applications and Heliyon
+    meta: 2026
   - icon: users
     emoji: "🪑"
-    title: Session Chair, 2025 IISE Annual Conference and Expo
+    title: Session Chair, AI Methods for Complex Systems III (DAIS), 2025 IISE Annual Conference and Expo
     meta: May 2025
 
 leadership:
@@ -105,7 +114,7 @@ leadership:
     text: Lead organizing committees for sporting events and community engagement.
   - icon: users
     emoji: "🚀"
-    title: Founder and Director, Computational Intelligence and Operations Lab (CIOL)
+    title: Co-Founder and Co-Director, Computational Intelligence and Operations Lab (CIOL)
     meta: Jan 2022 to present
     text: 'An open research and learning community at the intersection of optimization and machine learning. <a href="https://github.com/ciol-researchlab/CIOL-Winter-ML-Bootcamp" target="_blank" rel="noopener">Bootcamp materials</a>'
   - icon: grad
@@ -132,12 +141,28 @@ memberships:
   - Institute of Industrial and Systems Engineers (IISE), Member, 2025 to 2027
 
 press:
-  - title: IISE Innovative Design Competition 2025 — 1st Place, Hearth AI
+  - title: "IISE Innovative Design Competition 2025: 1st Place, Hearth AI"
     source: Institute of Industrial and Systems Engineers
     url: https://www.iise.org/Details.aspx?id=41826
-  - title: 2025 INFORMS Stakeholder Engagement Data Challenge — First Runner-Up
+  - title: "2025 INFORMS Stakeholder Engagement Data Challenge: First Runner-Up"
     source: Computational Intelligence and Operations Lab (LinkedIn)
     url: https://www.linkedin.com/posts/ciol-research_happy-to-share-that-team-ciol-and-louisiana-activity-7391096869776580608-UzGJ
+
+open_science:
+  - emoji: "🧩"
+    title: "SupplyGraph: open-source benchmark for supply chain planning with GNNs"
+    meta: 2024
+    text: >-
+      Dataset, baselines, and reproducible experiments from the AAAI 2024 workshop paper. Used by NVIDIA as the example
+      dataset for the supply chain forecasting workflow in its Kumo Engine documentation, and in independent studies,
+      including a Georgia Tech study at the KDD 2025 Workshop on Causal Inference and Machine Learning in Practice and a
+      2026 Journal of Intelligent Manufacturing article by researchers at Georgia Tech and Northeastern University.
+    url: https://github.com/ciol-researchlab/SupplyGraph
+  - emoji: "📚"
+    title: "CIOL open resources (Co-Founder and Co-Director)"
+    meta: Jan 2022 to present
+    text: An open research and learning ecosystem at the intersection of optimization and machine learning, with reproducible code, tutorials, and research dissemination.
+    url: https://github.com/ciol-researchlab
 
 personal: >-
   I enjoy organizing community sports, mentoring students, and building practical ML systems that connect real-world

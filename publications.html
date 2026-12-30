@@ -3,7 +3,7 @@ layout: page
 title: Publications
 eyebrow: "📚 Publications"
 heading: Publications
-lead: 13 journal articles, 11 conference and workshop papers, 8 preprints, 2 posters, and an M.S. thesis (as of August 27, 2026). Search by title, venue, author, or keyword, or filter by type and topic.
+lead: 14 journal articles, 11 conference and workshop papers, 7 preprints, 2 posters, and an M.S. thesis (as of December 2026). Search by title, venue, author, or keyword, or filter by type and topic.
 description: Publications of MD Shafikul Islam in manufacturing AI, computer vision, graph learning and digital twins.
 ---
 {%- assign pubs = site.data.publications -%}
@@ -44,7 +44,7 @@ description: Publications of MD Shafikul Islam in manufacturing AI, computer vis
       <article class="pub" data-type="{{ p.type }}" data-tags="{{ p.tags | join: '|' }}">
         <div class="pub-id">{{ p.id }}</div>
         <div>
-          <h3 class="pub-title">{{ p.title }}{% if p.status == "workshop" %} <span class="status status-accent">Workshop</span>{% elsif p.status == "major revision" %} <span class="status status-accent">Major revision</span>{% endif %}</h3>
+          <h3 class="pub-title">{{ p.title }}{% if p.status == "workshop" %} <span class="status status-accent">Workshop</span>{% elsif p.status == "accepted" %} <span class="status status-ok">Accepted, in production</span>{% endif %}</h3>
           <p class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
           <p class="pub-venue">{{ p.venue }}{% if p.year %}, {{ p.year }}{% endif %}</p>
           {% if p.note %}<p class="pub-note">{% include icon.html name="trophy" %} {{ p.note }}</p>{% endif %}

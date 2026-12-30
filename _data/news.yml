@@ -1,4 +1,16 @@
 # Newest first. type: paper | award | talk | milestone | service | research
+- date: "Dec 29, 2026"
+  type: research
+  text: >-
+    Our open-source <strong>SupplyGraph</strong> benchmark is used by <strong>NVIDIA</strong> as the example dataset for the supply chain forecasting workflow in its <strong>Kumo Engine documentation</strong> (<a href="https://github.com/ciol-researchlab/SupplyGraph" target="_blank" rel="noopener">SupplyGraph on GitHub</a>).
+- date: "Sep 27, 2026"
+  type: paper
+  text: >-
+    <em>Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing</em> <strong>accepted in the ASME Journal of Computing and Information Science in Engineering (JCISE)</strong>; now in production (<a href="https://doi.org/10.1002/jcis.70015" target="_blank" rel="noopener">DOI</a>, <a href="https://arxiv.org/abs/2604.05077" target="_blank" rel="noopener">arXiv</a>).
+- date: "Sep 2026"
+  type: research
+  text: >-
+    Joined the NSF-funded collaborative project <strong>AI-Enabled Digital Twins for Resilient Freshwater Infrastructure and Communities under Cascading Hazards</strong> (NSF Award 2620846, 2026 to 2029), working on the predictive digital twin component.
 - date: "Aug 14, 2026"
   type: milestone
   text: >-
@@ -26,7 +38,7 @@
 - date: "Apr 2026"
   type: service
   text: >-
-    Served as a <strong>judge</strong> for the Louisiana Science and Engineering Fair, Senior Division.
+    Served as a <strong>volunteer judge</strong> for the Louisiana Science and Engineering Fair, Senior Division.
 - date: "Apr 2026"
   type: paper
   text: >-
@@ -50,15 +62,11 @@
 - date: "Oct 25, 2025"
   type: award
   text: >-
-    Runner-up, <strong>Stakeholder Engagement Data Challenge</strong> at <strong>INFORMS Annual Meeting 2025</strong>, for large-scale stakeholder analytics supporting strategy design for professional societies.
+    <strong>First Runner-up</strong>, <strong>Stakeholder Engagement Data Challenge</strong> at <strong>INFORMS Annual Meeting 2025</strong>, for large-scale stakeholder analytics supporting strategy design for professional societies.
 - date: "Oct 25, 2025"
   type: talk
   text: >-
     Presented <em>“Privacy-Aware Porosity Prediction in Metal Additive Manufacturing using Hierarchical Graph Attention Networks”</em> at <strong>INFORMS Annual Meeting 2025</strong>.
-- date: "Sep 2025"
-  type: research
-  text: >-
-    Proposal recommended: <em>“Cross-Modality Domain Adaptation for Anomaly Detection in LPBF Systems”</em> (NASA EPSCoR CAN, Aug 2025).
 - date: "Aug 01, 2025"
   type: service
   text: >-
@@ -82,11 +90,11 @@
 - date: "Jun 03, 2025"
   type: award
   text: >-
-    <strong>Champion</strong>, <strong>IISE Innovative Design Competition</strong>, IISE Annual Conference & Expo 2025, for “Hearth AI: Meaningful Connection at your Fingertips”.
+    <strong>1st Place</strong>, <strong>IISE Innovative Design Competition</strong>, IISE Annual Conference & Expo 2025, for “Hearth AI: Meaningful Connection at your Fingertips”.
 - date: "Jun 02, 2025"
   type: award
   text: >-
-    2nd Runner-up, <strong>QCRE Data Challenge</strong>, IISE Annual Conference & Expo 2025.
+    <strong>3rd Place</strong>, <strong>QCRE Data Challenge Competition</strong>, IISE Annual Conference & Expo 2025.
 - date: "May 31, 2025"
   type: talk
   text: >-
@@ -130,7 +138,7 @@
 - date: "Apr 2024"
   type: award
   text: >-
-    University Merit Scholarship, Shahjalal University of Science and Technology (2020 to 2024), Top 5% for four consecutive years.
+    University Merit Scholarship, Shahjalal University of Science and Technology (2020 to 2024), awarded for four consecutive years.
 - date: "Jan 2024"
   type: paper
   text: >-

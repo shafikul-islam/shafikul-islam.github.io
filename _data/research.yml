@@ -74,10 +74,12 @@ featured:
     image: /assets/images/research/gnn_methods.png
     alt: Graph neural network methodology figure
     tags: [Graph ML, Privacy, Additive Manufacturing]
-    venue: Major revision at ASME JCISE, arXiv:2604.05077
+    venue: ASME JCISE, 2026 (accepted, in production)
     teaser: Embedding-level local differential privacy with feature-aware, anisotropic noise allocation, combined with a layer-wise graph attention network, enables collaborative porosity detection while preserving much of the non-private utility.
     tldr: /research/private-graph-am/
     links:
+      - label: DOI
+        url: https://doi.org/10.1002/jcis.70015
       - label: arXiv
         url: https://arxiv.org/abs/2604.05077
   - title: "Beyond local receptive fields: vision transformers for real-time surface defect detection in FDM"
@@ -116,8 +118,8 @@ highlights:
     tag: Talk
   - image: /assets/images/gallery/iise_innovative_design.jpg
     title: IISE Innovative Design Competition
-    caption: Champion, Hearth AI project.
-    tag: Champion
+    caption: 1st Place, Hearth AI project.
+    tag: 1st Place
   - image: /assets/images/gallery/Preenting My research of GNN.jpg
     title: Technical presentation
     caption: Graph neural networks for porosity prediction.

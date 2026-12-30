@@ -9,12 +9,12 @@ degrees:
     status: In progress
     tint: blue
     meta:
-      - [Advisor, '<a href="https://www.lsu.edu/eng/mie/people/faculty/bappy.php" target="_blank" rel="noopener">Dr. Mahathir Mohammad Bappy</a>, AnalyticsIQ Lab']
+      - [Advisor, '<a href="https://www.lsu.edu/eng/mie/people/faculty/bappy.php" target="_blank" rel="noopener">Dr. Mahathir Mohammad Bappy</a>, ASTRA Research Lab']
     text: >-
       Research focus: <strong>trustworthy and transferable autonomy for cyber-physical systems</strong>, geometry-invariant
       melt pool control, and physics-informed generative AI for self-healing manufacturing.
     bullets:
-      - "<strong>Physics-informed ML for process defect detection and fatigue modeling (NSF LAMDA):</strong> co-authored the funded proposal, built a sensor-integrated WAAM platform, and developed PI-CNN and physics-guided LSTM models for porosity and fatigue prediction."
+      - "<strong>Physics-informed ML for process defect detection and fatigue modeling (NSF LAMDA):</strong> assisted the PI in preparing the funded proposal and serve as the graduate researcher executing it; built a sensor-integrated WAAM platform, and developed PI-CNN and physics-guided LSTM models for porosity and fatigue prediction."
   - degree: M.S. in Industrial Engineering (Thesis Option)
     emoji: "🎓"
     school: Louisiana State University (LSU)
@@ -37,12 +37,12 @@ degrees:
     status: Completed 2024
     tint: yellow
     meta:
-      - [GPA, "3.74/4.00 (top 5% of 60 students)"]
+      - [CGPA, "3.74/4.00"]
       - [Advisor, '<a href="https://www.sust.edu/d/ipe/faculty-profile-detail/310" target="_blank" rel="noopener">Dr. A. M. M. Mukaddes</a>']
     bullets:
       - '<strong>Thesis:</strong> "Predict Students'' Performance and Optimize Preparatory Leave: An Integrated Deep Learning and Dynamic Programming Approach."'
       - "<strong>SUST Research Center project:</strong> automated timetabling software using a genetic algorithm."
-      - University Merit Scholarship (top 5% of class) for four consecutive years (2020 to 2024).
+      - University Merit Scholarship for four consecutive years (2020 to 2024).
 
 coursework:
   completed:

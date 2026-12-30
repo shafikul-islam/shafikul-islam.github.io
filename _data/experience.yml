@@ -1,27 +1,31 @@
 research:
   - role: Graduate Research Assistant
     emoji: "🔬"
-    org: AnalyticsIQ Lab, Louisiana State University
+    org: ASTRA Research Lab, Louisiana State University
     url: https://www.lsu.edu/eng/mie/people/faculty/bappy.php
     when: Jan 2025 to present
     location: Baton Rouge, LA, USA
     text: >-
-      Doctoral research on trustworthy autonomy for cyber-physical systems in metal additive manufacturing. Co-authored a
-      successful <a href="https://www.nsf.gov/" target="_blank" rel="noopener">NSF</a> proposal and support experimental
-      infrastructure that integrates thermal, optical, and electrical sensors on a wire arc additive manufacturing (WAAM) platform.
+      Doctoral research on trustworthy autonomy for cyber-physical systems in metal additive manufacturing. On the
+      <strong>NSF EPSCoR LAMDA</strong> seed grant (NSF OIA-1946231), I assisted the PI in preparing the proposal and serve as
+      the graduate researcher executing the funded work, including a sensor-integrated wire arc additive manufacturing (WAAM)
+      platform that synchronizes IR thermal imaging, optical emission, and electrical sensors.
     bullets:
       - Developing a <strong>physics-informed convolutional neural network (PI-CNN)</strong> that fuses multimodal in-situ WAAM signals for real-time porosity detection, validated with <strong>X-ray computed tomography (XCT)</strong>.
       - Formulating a <strong>physics-guided LSTM fatigue model</strong> that links process-induced defects to structural performance by combining fracture mechanics with deep learning.
+      - Developing <strong>entropy-aware model predictive control</strong> for transient quality mitigation, moving from in-process monitoring to corrective action.
+      - Developed <strong>feature-aware local differential privacy</strong> for graph learning on AM process data, so models can be shared without exposing proprietary process parameters (accepted, ASME JCISE).
+      - "<strong>AI-enabled digital twins for resilient freshwater infrastructure</strong> (NSF Award 2620846, Sep 2026 to Aug 2029): assigned by the PI to the predictive digital twin component, covering anomaly detection on sensor streams, graph-based modeling of networked systems, and probabilistic forecasting under uncertainty."
       - "<strong>DrinkSafe LA</strong> (National Academies Gulf Research Program and NOAA): built and debugged Python data pipelines for water-quality indicators and supported resilience modeling."
-    tags: [WAAM, Physics-informed ML, Edge AI, XCT]
-  - role: Founder and Director
+    tags: [WAAM, Physics-informed ML, XCT, Digital Twins]
+  - role: Co-Founder and Co-Director
     emoji: "🚀"
     org: Computational Intelligence and Operations Lab (CIOL)
     url: https://github.com/ciol-researchlab
     when: Jan 2022 to present
     location: Sylhet, Bangladesh (remote)
     text: >-
-      Founded an open research and learning lab connecting Industrial Engineering and AI. I mentor students and lead projects on graph
+      Co-founded an open research and learning lab connecting Industrial Engineering and AI. I mentor students and lead projects on graph
       neural networks, optimization, and decision-focused learning for supply-chain and manufacturing problems.
     bullets:
       - Developed <strong>SupplyGraph</strong>, a benchmark dataset and framework for multi-echelon supply-chain planning with GNNs.
@@ -43,8 +47,8 @@ research:
 mentoring:
   - role: Undergraduate Research Mentor
     emoji: "🧑‍🏫"
-    org: AnalyticsIQ Lab, LSU
-    when: 2024 to present
+    org: ASTRA Research Lab, LSU
+    when: 2025 to present
     text: Directing two undergraduate researchers in designing and running experiments for cyber-physical manufacturing systems, with hands-on guidance on AI-driven sensing, data pipelines, and manufacturing analytics.
   - role: Instructor and Mentor
     emoji: "📚"

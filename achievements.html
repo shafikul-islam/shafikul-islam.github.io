@@ -38,10 +38,11 @@ lead: Recognition for research and design work, grant proposals I helped write, 
       </ul>
     </div>
     <div class="card card-rule-blue">
-      <h2 style="font-size:1.35rem;">💡 Grant proposal writing</h2>
+      <h2 style="font-size:1.35rem;">💡 Grant writing experience</h2>
+      {% if a.grants_note %}<p class="muted" style="font-size:.9rem;margin:-4px 0 10px;">{{ a.grants_note }}</p>{% endif %}
       <ul class="item-list">
         {%- for i in a.grants %}
-        <li><span class="item-icon icon-{% cycle 'green', 'yellow', 'blue', 'rose' %}"><span class="item-emoji">{{ i.emoji }}</span></span><span><strong>{{ i.title }}</strong><span class="item-meta">{{ i.meta }}</span><span class="status {{ i.status_class }}" style="margin:6px 0 0;">{{ i.status }}</span></span></li>
+        <li><span class="item-icon icon-{% cycle 'green', 'yellow', 'blue', 'rose' %}"><span class="item-emoji">{{ i.emoji }}</span></span><span><strong>{{ i.title }}</strong><span class="item-meta">{{ i.meta }}</span>{% if i.text %}{{ i.text }}<br>{% endif %}<span class="status {{ i.status_class }}" style="margin:6px 0 0;">{{ i.status }}</span></span></li>
         {%- endfor %}
       </ul>
     </div>
@@ -94,6 +95,10 @@ lead: Recognition for research and design work, grant proposals I helped write, 
       <div class="eyebrow">📣 Media and press</div>
       <ul class="item-list">{% for m in a.press %}<li><span class="item-icon icon-violet">{% include icon.html name="mic" %}</span><span><a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }}</a><span class="item-meta">{{ m.source }}</span></span></li>{% endfor %}</ul>
     </div>
+  </div>
+  <div class="container" style="margin-top:28px;">
+    <div class="eyebrow">🔓 Open science</div>
+    <ul class="item-list">{% for o in a.open_science %}<li><span class="item-icon icon-green"><span class="item-emoji">{{ o.emoji }}</span></span><span><a href="{{ o.url }}" target="_blank" rel="noopener"><strong>{{ o.title }}</strong></a><span class="item-meta">{{ o.meta }}</span>{{ o.text }}</span></li>{% endfor %}</ul>
   </div>
   <div class="container" style="margin-top:28px;">
     <div>

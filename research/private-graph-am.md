@@ -2,12 +2,12 @@
 layout: tldr
 title: "Summary: Feature-aware local differential privacy for graph learning in metal AM"
 permalink: /research/private-graph-am/
-kind: Preprint
+kind: Journal article
 short_title: Privacy-preserving graph learning for porosity detection
 paper_title: Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing
 authors: Islam, M. S., Bappy, M. M., Tushar, S. R., Arifuzzaman, M.
-venue: Major revision at ASME Journal of Computing and Information Science in Engineering (JCISE). arXiv:2604.05077, 2026
-status: Under major revision
+venue: ASME Journal of Computing and Information Science in Engineering (JCISE), 2026. Accepted September 27, 2026; in production
+status: Accepted, in production
 description: Research summary of feature-aware anisotropic local differential privacy for graph-based porosity detection in metal additive manufacturing.
 method_image: /assets/images/research/gnn_methods.png
 method_caption: "Graph attention network that classifies each node of the layer-wise melt-pool graph as porous or non-porous."
@@ -46,6 +46,7 @@ why: >-
   The method supports privacy-preserving quality assurance in multi-stakeholder settings, such as AM-as-a-service
   platforms, where participants benefit from shared models but cannot share raw process data.
 links:
+  - { label: DOI, url: "https://doi.org/10.1002/jcis.70015" }
   - { label: arXiv, url: "https://arxiv.org/abs/2604.05077" }
   - { label: All publications, url: /publications/ }
 ---

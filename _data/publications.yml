@@ -1,7 +1,22 @@
 # Source: CV dated July 7, 2026. Author lists are copied from the CV; my name is in **bold**.
-# type: journal | conf | preprint | poster.  status: published | workshop | major revision | preprint | poster
+# type: journal | conf | preprint | poster | thesis.  status: published | accepted | workshop | preprint | poster
 
 # ---------- Journal articles ----------
+- id: J14
+  type: journal
+  status: accepted
+  title: Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing
+  authors: "**Islam, M. S.**, Bappy, M. M., Tushar, S. R., Arifuzzaman, M."
+  venue: "<i>ASME Journal of Computing and Information Science in Engineering (JCISE)</i>, accepted Sep 27, 2026, in production"
+  year: 2026
+  tags: [Manufacturing, Graph Neural Networks, Privacy]
+  links:
+  - label: DOI
+    url: https://doi.org/10.1002/jcis.70015
+  - label: arXiv
+    url: https://arxiv.org/abs/2604.05077
+  - label: Plain summary
+    url: /research/private-graph-am/
 - id: J13
   type: journal
   status: published
@@ -52,7 +67,7 @@
   status: published
   title: "Beyond local receptive fields: Vision transformers for real-time surface defect detection in FDM"
   authors: "**Islam, M. S.**, Bappy, M. M., Tushar, S. R., et al."
-  venue: <i>The International Journal of Advanced Manufacturing Technology</i>, pp. 1-22
+  venue: <i>The International Journal of Advanced Manufacturing Technology</i>, vol. 143, no. 9, pp. 5399-5420
   year: 2026
   tags: [Manufacturing, Computer Vision]
   links:
@@ -78,7 +93,7 @@
   status: published
   title: "AI-Enabled Modeling for Smart Rural Wastewater Treatment Systems: Current Practices and Remaining Gaps"
   authors: De La Hoz, J. L. M., Bappy, M. M., **Islam, M. S.**, Marcantel, M., Hayes, M. P.
-  venue: <i>Applied Water Science</i>
+  venue: <i>Applied Water Science</i>, vol. 16, 40
   year: 2026
   tags: [Time Series]
   links:
@@ -142,7 +157,7 @@
 - id: J1
   type: journal
   status: published
-  title: "Evaluating Challenges to the Adoption of Smart Textiles in Readymade Garment Industries: Implications for Sustainable Business Development"
+  title: "An interval valued intuitionistic fuzzy approach to evaluate the challenges for adopting the smart textiles in readymade garment industries: Implications for sustainable business development"
   authors: "**Islam, M. S.**, Tushar, S. R., Bappy, M. M., Ali, M., Al Nadim, A."
   venue: <i>Green Technologies and Sustainability</i>, vol. 3, no. 3, 100225
   year: 2025
@@ -200,7 +215,7 @@
   type: conf
   status: published
   title: "FRACTURE FINDER: Vertebral Fracture Localization for Spine X-Ray Analysis"
-  authors: "**Islam, M. S.**, Bappy, A. M. A., Wasi, A. T., Mohammad, M."
+  authors: "**Islam, M. S.**, Bappy, M. M., Wasi, A. T., Anik, M. A."
   venue: <i>IISE Annual Conference and Expo</i>
   year: 2025
   tags: [Computer Vision, Healthcare AI]
@@ -273,19 +288,6 @@
   tags: [Time Series]
 
 # ---------- Preprints and working papers ----------
-- id: P8
-  type: preprint
-  status: major revision
-  title: Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing
-  authors: "**Islam, M. S.**, Bappy, M. M., Tushar, S. R., Arifuzzaman, M."
-  venue: "Major revision at <i>ASME Journal of Computing and Information Science in Engineering (JCISE)</i>, arXiv:2604.05077"
-  year: 2026
-  tags: [Manufacturing, Graph Neural Networks, Privacy]
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2604.05077
-  - label: Plain summary
-    url: /research/private-graph-am/
 - id: P7
   type: preprint
   status: preprint
