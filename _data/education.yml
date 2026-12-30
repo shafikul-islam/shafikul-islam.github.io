@@ -9,7 +9,7 @@ degrees:
     status: In progress
     tint: blue
     meta:
-      - [Advisor, '<a href="https://www.lsu.edu/eng/mie/people/faculty/bappy.php" target="_blank" rel="noopener">Dr. Mahathir Mohammad Bappy</a>, ASTRA Research Lab']
+      - [Advisor, '<a href="https://www.lsu.edu/eng/mie/people/faculty/bappy.php" target="_blank" rel="noopener">Dr. Mahathir Mohammad Bappy</a>, <a href="http://astra-researchlab.com/" target="_blank" rel="noopener">ASTRA Research Lab</a>']
     text: >-
       Research focus: <strong>trustworthy and transferable autonomy for cyber-physical systems</strong>, geometry-invariant
       melt pool control, and physics-informed generative AI for self-healing manufacturing.

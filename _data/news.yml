@@ -2,7 +2,7 @@
 - date: "Dec 29, 2026"
   type: research
   text: >-
-    Our open-source <strong>SupplyGraph</strong> benchmark is used by <strong>NVIDIA</strong> as the example dataset for the supply chain forecasting workflow in its <strong>Kumo Engine documentation</strong> (<a href="https://github.com/ciol-researchlab/SupplyGraph" target="_blank" rel="noopener">SupplyGraph on GitHub</a>).
+    Our open-source <strong>SupplyGraph</strong> benchmark is used by <strong>NVIDIA</strong> as the example dataset for the supply chain forecasting workflow in its <strong>Kumo Engine documentation</strong> (<a href="https://docs.nvidia.com/sdgm/kumo-engine/get-started-with-kumo-engine/workflows-and-solutions/supply-chain/xai-in-supply-chain#define-the-forecast-before-explaining-it" target="_blank" rel="noopener">NVIDIA docs</a>, <a href="https://github.com/ciol-researchlab/SupplyGraph" target="_blank" rel="noopener">SupplyGraph on GitHub</a>).
 - date: "Sep 27, 2026"
   type: paper
   text: >-

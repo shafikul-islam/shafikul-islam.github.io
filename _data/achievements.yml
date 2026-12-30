@@ -154,7 +154,7 @@ open_science:
     meta: 2024
     text: >-
       Dataset, baselines, and reproducible experiments from the AAAI 2024 workshop paper. Used by NVIDIA as the example
-      dataset for the supply chain forecasting workflow in its Kumo Engine documentation, and in independent studies,
+      dataset for the supply chain forecasting workflow in its <a href="https://docs.nvidia.com/sdgm/kumo-engine/get-started-with-kumo-engine/workflows-and-solutions/supply-chain/xai-in-supply-chain#define-the-forecast-before-explaining-it" target="_blank" rel="noopener">Kumo Engine documentation</a>, and in independent studies,
       including a Georgia Tech study at the KDD 2025 Workshop on Causal Inference and Machine Learning in Practice and a
       2026 Journal of Intelligent Manufacturing article by researchers at Georgia Tech and Northeastern University.
     url: https://github.com/ciol-researchlab/SupplyGraph

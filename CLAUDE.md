@@ -55,7 +55,7 @@ Following advice from Sohan's advisor: do not put unpublished research ideas, me
 - M.S. in Industrial Engineering (Thesis Option), Louisiana State University. Conferred August 14, 2026.
 - M.S. thesis: "Trustworthy Artificial Intelligence for Real-Time Quality Assurance in Additive Manufacturing." https://repository.lsu.edu/gradschool_theses/6431/
 - B.S. in Industrial and Production Engineering, Shahjalal University of Science and Technology, Bangladesh, 2024. CGPA 3.74/4.00. The November 2026 CV no longer claims "top 5 percent"; do not use it.
-- Advisor: Dr. Mahathir Mohammad Bappy. Lab: ASTRA Research Lab, LSU (formerly listed as AnalyticsIQ Lab).
+- Advisor: Dr. Mahathir Mohammad Bappy. Lab: ASTRA Research Lab, LSU, http://astra-researchlab.com/ (formerly listed as AnalyticsIQ Lab).
 - Co-Founder and Co-Director, Computational Intelligence and Operations Lab (CIOL), since January 2022.
 - Grant writing: supporting role to the PI unless noted (LAMDA seed grant: assisted with the proposal, graduate researcher on the funded work; I-Corps: Entrepreneurial Lead).
 - Publication counts (as of the November 2026 CV): 14 journal papers (J14 accepted, in production), 11 conference and workshop papers, 7 preprints, 2 posters. Update these numbers whenever publications change.
